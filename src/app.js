@@ -24,6 +24,13 @@ app.get("/estado", (req, res) => {
   });
 });
 
+app.get("/version", (req, res) => {
+  res.json({
+    proyecto: "guia1-backend-node-express",
+    version: "1.0.0"
+  });
+}); 
+
 app.listen(PORT, () => {
   console.log(`Servidor corriendo en http://localhost:${PORT}`);
 });
