@@ -1,0 +1,22 @@
+const express = require("express");
+const app = express();
+
+const PORT = process.env.PORT || 3000;
+
+app.use(express.json());
+
+app.get("/", (req, res) => {
+  res.json({
+    mensaje: "Backend con Node.js y Express funcionando correctamente"
+  });
+});
+
+app.get("/saludo", (req, res) => {
+  res.json({
+    mensaje: "Bienvenido al backend con Node.js y Express"
+  });
+});
+
+app.listen(PORT, () => {
+  console.log(`Servidor corriendo en http://localhost:${PORT}`);
+});
