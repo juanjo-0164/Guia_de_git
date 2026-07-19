@@ -8,11 +8,12 @@ API sencilla que expone dos endpoints básicos para demostrar el flujo de trabaj
 
 ## Endpoints
 
-| Método | Ruta      | Descripción                          |
-|--------|-----------|---------------------------------------|
-| GET    | `/`       | Verifica que el servidor está activo |
-| GET    | `/saludo` | Retorna un mensaje de bienvenida     |
-
+| Método | Ruta       | Descripción                          |
+|--------|------------|----------------------------------------|
+| GET    | `/`        | Verifica que el servidor está activo |
+| GET    | `/saludo`  | Retorna un mensaje de bienvenida     |
+| GET    | `/estado`  | Retorna el estado del servidor y la fecha actual |
+| GET    | `/version` | Retorna el nombre y versión del proyecto |
 ## Instalación
 
 ```bash
