@@ -13,7 +13,7 @@ app.get("/", (req, res) => {
 
 app.get("/saludo", (req, res) => {
   res.json({
-    mensaje: "Bienvenido al backend con Node.js y Express"
+    mensaje: "Bienvenido al backend con Node.js y Express - version rama feature-saludo"
   });
 });
 
