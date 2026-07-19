@@ -33,3 +33,7 @@ El servidor corre en `http://localhost:3000`.
 - Node.js
 - Express
 - Git / GitHub
+
+## Colaborador
+
+Actualización realizada por Juan José como parte del reto de trabajo colaborativo con Pull Request.
