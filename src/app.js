@@ -17,6 +17,13 @@ app.get("/saludo", (req, res) => {
   });
 });
 
+app.get("/estado", (req, res) => {
+  res.json({
+    estado: "activo",
+    fecha: new Date()
+  });
+});
+
 app.listen(PORT, () => {
   console.log(`Servidor corriendo en http://localhost:${PORT}`);
 });
